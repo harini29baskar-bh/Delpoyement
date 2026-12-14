@@ -1,0 +1,13 @@
+{
+  "exported_at": "2026-11-30T08:53:00.689Z",
+  "note": "Pseudonymized analytics extracts. Treat as private data; do not publish raw exports.",
+  "exported_rows": {
+    "users": 14,
+    "problems": 200,
+    "progresses": 8,
+    "xp_transactions": 8,
+    "access_requests": 27,
+    "phases": 10,
+    "audit_logs": 94
+  }
+}

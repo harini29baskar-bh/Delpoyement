@@ -1,0 +1,9 @@
+transaction_key,user_key,problem_key,points,reason,created_at
+"84ea44d50d8ed002","05a78a3de14de506","1280beb658eccc91","10","Problem completed","2026-11-05T02:55:25.972Z"
+"bb031aa461b6da96","be595b48fc844e4b","1280beb658eccc91","10","Problem completed","2026-11-05T08:23:41.630Z"
+"e5bab6c3a15969de","be595b48fc844e4b","917213b13b1a1f2d","10","Problem completed","2026-11-05T08:23:46.471Z"
+"2214cb0c76fd4b33","be595b48fc844e4b","68c77b82a244c44f","10","Problem completed","2026-11-05T08:23:47.299Z"
+"c1f28bd6d4082d78","be595b48fc844e4b","06485929e8f6b4c1","10","Problem completed","2026-11-05T09:20:53.186Z"
+"c1782cf35f9a948f","caa94a2e021bb466","1280beb658eccc91","10","Problem completed","2026-11-05T09:45:45.281Z"
+"31c7d6f617093dc4","caa94a2e021bb466","917213b13b1a1f2d","10","Problem completed","2026-11-05T09:45:56.659Z"
+"313a55185701e67f","e0ec1aa83a52edca","1280beb658eccc91","10","Problem completed","2026-11-27T17:06:39.568Z"
